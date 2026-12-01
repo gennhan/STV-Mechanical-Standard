@@ -1,0 +1,35 @@
+{
+  "_ghi_chu": "Mẫu cấu hình theo máy/cơ quan. Chép thành site.local.json (không đưa lên Git) rồi điền giá trị thật. Skill Inventor Automation / SolidWorks Automation đọc file này; skill tiêu chuẩn KHÔNG ghi cứng đường dẫn máy.",
+  "co_quan": {
+    "ten_hien_thi_khung_ten": "<tên đơn vị trên khung tên>",
+    "uu_tien_template_co_quan": true
+  },
+  "inventor": {
+    "phien_ban": "2021",
+    "template_chi_tiet": "<thư mục template>\\Standard.ipt",
+    "template_ban_ve_hstk": "<thư mục template>\\<template HSTK>.idw",
+    "drafting_standard": "TCVN",
+    "sheet_format_ban_ve_chi_tiet": { "A4": "A4 D KTM", "A3": "A3 N KTM", "A2": "A2 N KTM", "A1": "A1 N KTM", "A0": "A0 N KTM" },
+    "sheet_format_ban_ve_lap": { "A3": "A3 N BL", "A2": "A2 N BL", "A1": "A1 N BL", "A0": "A0 N BL" },
+    "layer": { "net_dam": "Net dam", "net_manh": "Net manh", "duong_tam": "Duong tam", "kich_thuoc": "Kich thuoc", "mat_cat": "Mat cat", "net_khuat": "Net khuat" },
+    "thu_vien_vat_lieu_tcvn": "<đường dẫn thư viện vật liệu .adsklib có tên TCVN – CHƯA CÓ, xem S01 §0>",
+    "anh_xa_khung_ten": {
+      "_trang_thai": "CHƯA XÁC MINH – điền sau khi kiểm title block (S01 §0)",
+      "ten_chi_tiet": "<iProperty, nghi là Title>",
+      "ky_hieu_ban_ve": "Part Number",
+      "vat_lieu": "Material (Physical)",
+      "khoi_luong": "Mass (Physical) – cần định dạng dấu phẩy",
+      "ti_le": "<SHEET SCALE>"
+    }
+  },
+  "solidworks": {
+    "phien_ban": "2024",
+    "template_chi_tiet": "<đường dẫn .prtdot>",
+    "template_ban_ve_hstk": "<đường dẫn .drwdot>",
+    "drafting_standard_file": "<đường dẫn .sldstd>",
+    "sheet_format": "<đường dẫn .slddrt>",
+    "thu_vien_vat_lieu_tcvn": "<đường dẫn .sldmat>",
+    "_trang_thai": "CHƯA KIỂM TRÊN MÁY"
+  },
+  "python": "python"
+}

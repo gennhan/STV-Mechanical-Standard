@@ -1,0 +1,77 @@
+he,mac,trang_thai,Sut_MPa,Sy_MPa,HB,do_gian_dai_pct,loai_tri_so,nguon
+AISI,1006,cán nóng,300,170,86,30,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1006,kéo nguội,330,280,95,20,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1010,cán nóng,320,180,95,28,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1010,kéo nguội,370,300,105,20,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1015,cán nóng,340,190,101,28,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1015,kéo nguội,390,320,111,18,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1018,cán nóng,400,220,116,25,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1018,kéo nguội,440,370,126,15,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1020,cán nóng,380,210,111,25,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1020,kéo nguội,470,390,131,15,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1030,cán nóng,470,260,137,20,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1030,kéo nguội,520,440,149,12,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1035,cán nóng,500,270,143,18,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1035,kéo nguội,550,460,163,12,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1040,cán nóng,520,290,149,18,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1040,kéo nguội,590,490,170,12,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1045,cán nóng,570,310,163,16,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1045,kéo nguội,630,530,179,12,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1050,cán nóng,620,340,179,15,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1050,kéo nguội,690,580,197,10,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1060,cán nóng,680,370,201,12,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1080,cán nóng,770,420,229,10,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1095,cán nóng,830,460,248,10,ASTM tối thiểu (cỡ 18–32 mm),Shigley Table A-20
+AISI,1030,Thường hóa 925°C,521,345,149,32,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1030,Ủ 870°C,430,317,137,35,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1030,Tôi nước + ram 425°C,731,579,302,23,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1040,Thường hóa 900°C,590,374,170,28,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1040,Ủ 790°C,519,353,149,30,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1040,Tôi + ram 425°C,758,552,241,21,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1040,Tôi + ram 650°C,634,434,192,29,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1050,Thường hóa 900°C,748,427,217,20,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1050,Ủ 790°C,636,365,187,24,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1050,Tôi nước + ram 425°C,1090,793,444,13,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1050,Tôi nước + ram 650°C,717,538,235,28,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1060,Thường hóa 900°C,776,421,229,18,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1060,Ủ 790°C,626,372,179,22,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1095,Thường hóa 900°C,1010,500,293,9,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,1095,Ủ 790°C,658,380,192,13,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4130,Thường hóa 870°C,670,436,197,25,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4130,Ủ 865°C,560,361,156,28,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4130,Tôi nước + ram 540°C,1030,910,315,17,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4140,Thường hóa 870°C,1020,655,302,18,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4140,Ủ 815°C,655,417,197,26,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4140,Tôi + ram 425°C,1250,1140,370,13,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4140,Tôi + ram 540°C,951,834,285,18,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4140,Tôi + ram 650°C,758,655,230,22,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4340,Tôi + ram 425°C,1470,1360,430,10,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4340,Tôi + ram 540°C,1170,1080,360,13,trung bình (một mẻ với Q&T),Shigley Table A-21
+AISI,4340,Tôi + ram 650°C,965,855,280,19,trung bình (một mẻ với Q&T),Shigley Table A-21
+JIS,S20C,thường hóa (N),402,245,116–174,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,S30C,thường hóa (N),471,284,137–197,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,S30C,tôi + ram (H),539,333,152–212,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,S45C,thường hóa (N),569,343,167–229,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,S45C,tôi + ram (H),686,490,201–269,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,SS400,–,402–510,216,,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,SCM420,–,932,,262–352,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,SCM435,–,932,785,269–331,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,SUS303,–,520,206,≤187,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,SUS304,–,520,206,≤200,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,FC200,đúc,200,,≤223,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,FC250,đúc,250,,≤241,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,FC300,đúc,300,,≤262,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,FC350,đúc,350,,≤277,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,FCD400,đúc,400,250,≤201,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,FCD450,đúc,450,280,143–217,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,FCD500,đúc,500,320,170–241,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,A2014,T4,412,245,,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,A2017,T4,353,196,,,tham khảo (catalog),MISUMI Key Standard tr.625
+JIS,A7075,T6,539,471,,,tham khảo (catalog),MISUMI Key Standard tr.625
+ASTM,Gang xám No.20,đúc,152,,156,,"điển hình (đổi từ kpsi ×6,895)",Shigley Table A-24(a)
+ASTM,Gang xám No.25,đúc,179,,174,,"điển hình (đổi từ kpsi ×6,895)",Shigley Table A-24(a)
+ASTM,Gang xám No.30,đúc,214,,201,,"điển hình (đổi từ kpsi ×6,895)",Shigley Table A-24(a)
+ASTM,Gang xám No.35,đúc,252,,212,,"điển hình (đổi từ kpsi ×6,895)",Shigley Table A-24(a)
+ASTM,Gang xám No.40,đúc,293,,235,,"điển hình (đổi từ kpsi ×6,895)",Shigley Table A-24(a)
+ASTM,Gang xám No.50,đúc,362,,262,,"điển hình (đổi từ kpsi ×6,895)",Shigley Table A-24(a)
+ASTM,Gang xám No.60,đúc,431,,302,,"điển hình (đổi từ kpsi ×6,895)",Shigley Table A-24(a)

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Cấu hình riêng của máy (đường dẫn template, tên đơn vị)
+config/site.local.json
+
+# File thử nghiệm CAD và ảnh tạm
+_test/
+*.ipt
+*.iam
+*.idw
+*.ipn
+*.dwg
+*.sldprt
+*.sldasm
+*.slddrw
+*.png
+*.jpg
+
+# Bản trích tài liệu nguồn (có bản quyền) – không phân phối
+_khao-sat/
+*.pdf
+
+# Hệ điều hành / Office
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
