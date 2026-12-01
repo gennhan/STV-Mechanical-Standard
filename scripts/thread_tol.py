@@ -90,6 +90,8 @@ def _show(res):
     else: print("  (D chỉ giới hạn dưới = d danh nghĩa)")
 
 if __name__ == "__main__":
+    try: sys.stdout.reconfigure(encoding="utf-8")  # Windows: pipe (iLogic/MCP) không lỗi tiếng Việt
+    except Exception: pass
     as_json = "--json" in sys.argv; a = [x for x in sys.argv[1:] if x != "--json"]
     if len(a) < 2: print(__doc__); sys.exit(1)
     try:

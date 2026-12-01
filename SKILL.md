@@ -82,6 +82,7 @@ python scripts/design_calc.py spring 2,5 20 8 150 50 music sg 60
 ```
 `design_calc.py` không kèm tham số in toàn bộ cú pháp (se, shaft_d, shaft_n, key, bolt, press_fit, gear, spring, fe, c10, bearing). Đơn vị SI: N, mm, MPa, N·mm.
 Thêm `--json` vào cuối lệnh của `fit_lookup.py`, `geom_tol.py`, `thread_tol.py`, `design_calc.py` để nhận một dòng JSON (cho iLogic/macro/MCP). Khi phối hợp với skill **Inventor Automation / SolidWorks Automation**: đọc `INTEGRATION.md`; đường dẫn template và ánh xạ khung tên của máy nằm trong `config/site.local.json` (mẫu: `config/site.example.json`).
+Đường dẫn trong skill này tính từ thư mục chứa SKILL.md (khi nhúng trong skill Automation là `standards/`); thư mục làm việc của agent có thể khác, nên ghép đường dẫn đầy đủ trước khi chạy script. Lệnh Python: `python` trên Windows, `python3` trên Linux. Dùng được trên Claude và Antigravity – cách cài, cách nhúng: `INTEGRATION.md` §2–4; hướng dẫn cho người dùng: `HUONG-DAN-SU-DUNG.md`.
 
 Dữ liệu dung sai (µm): `IT_grades.csv`, `fd_shaft.csv`, `fd_hole.csv` (đến 3150 mm), `delta_hole.csv`, `geom_tol_grade.csv`, `angle_tol_AT.csv` (µrad), `thread_fund_dev.csv`, `thread_tol_Td_TD1.csv`, `thread_tol_d2_D2.csv`, `thread_engagement.csv` (mm), `gear_tol.csv`.
 

@@ -1,5 +1,14 @@
 # Nhật ký thay đổi – skill tieu-chuan-co-khi
 
+## 1.1.0 – Dùng trên Claude và Antigravity (01/12/2026)
+- Mới: **HUONG-DAN-SU-DUNG.md** – hướng dẫn cho kỹ sư (cài đặt, câu hỏi mẫu, đọc nhãn nguồn/[KN]/⚠️/"Chưa có", dùng script, quy trình mẫu trục → bản vẽ, cấu hình máy, cập nhật).
+- INTEGRATION.md viết lại: submodule `standards/` là cách khuyến nghị (khóa tag, nâng phiên bản, clone `--recurse-submodules`, lưu ý Download ZIP và repo private); khối chèn SKILL.md cho skill Automation; mục 4 dùng trên Claude và Antigravity (định dạng, nơi cài theo App/IDE/CLI/Claude Code/ứng dụng Claude, đường dẫn khi chạy script, skill lồng, rule luôn bật của Antigravity, đóng gói .zip, MCP); checklist tích hợp; bỏ khuyến nghị `git submodule update --remote`.
+- Script: `fit_lookup`, `geom_tol`, `thread_tol`, `gear_w`, `design_calc` đặt stdout UTF-8 – gọi qua pipe trên Windows (iLogic `Process`, MCP) không còn lỗi mã hóa tiếng Việt; ví dụ iLogic thêm `StandardOutputEncoding = UTF8` và kiểm mã thoát.
+- README.md: cài đặt cho Antigravity/Claude, liên kết hướng dẫn, quy tắc phát hành theo tag. SKILL.md: ghi chú đường dẫn tương đối và nền tảng.
+- Mới: thư mục **integration/** – `tcvn_mechanical.md` (file thay thế, tiếng Anh, không chứa trị số, dùng chung cho skill SolidWorks và Inventor Automation) và `HUONG-DAN-AP-DUNG-ANTIGRAVITY.md` (đọc hai skill trên Antigravity ngày 01/12/2026: hiện trạng, bảng đối chiếu nội dung cũ với STV – rãnh then, ổ lăn, dấu thập phân, nhám, chữ, lề, mã TCVN chưa có nguồn; các bước áp dụng; RULE_CLAUSES của design_rule_check; câu lệnh giao việc cho agent).
+- Ghi nhận thiếu (đợt sau): cơ tính 65Mn, nhôm 5052-T651, 6061-T651, LCuZn20 (vật liệu trong template cơ quan); ISO 5817, ISO 13920.
+- Không đổi trị số, CSV, khóa JSON.
+
 ## 1.0.0 – Đóng gói (01/12/2026)
 - Test tích hợp trên Inventor 2021 (trục hộp giảm tốc): `_sources/bien-ban-test-inventor-2026-12-01.md` – 11 phát hiện.
 - Sửa theo test: S01 §0 (trị số đã xác minh của template HSTK: TCVN, First Angle, chữ 2,5; lỗi ô vật liệu, khối lượng, tên chi tiết); A04 §2.4 (chi tiết lắp then trên trục, [KN] ⚠️); B03 §7 (thứ tự ưu tiên bảng nhám chuyên dùng); D06 (thiếu da max ⚠️).

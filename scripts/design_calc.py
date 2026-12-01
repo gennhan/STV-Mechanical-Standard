@@ -274,6 +274,8 @@ def bearing_c10(FD, Lh, n, af=1.0, kind="bi", rel=90, x0=0.02, th_x0=4.439, b=1.
 def _f(v): return ("%.4g" % v).replace(".", ",")
 
 if __name__ == "__main__":
+    try: sys.stdout.reconfigure(encoding="utf-8")  # Windows: pipe (iLogic/MCP) không lỗi tiếng Việt
+    except Exception: pass
     AS_JSON = "--json" in sys.argv; a = [x for x in sys.argv[1:] if x != "--json"]
     if not a: print(__doc__); sys.exit(1)
     def out(r, unit=""):

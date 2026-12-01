@@ -25,6 +25,8 @@ def W(m, z, x=0.0, zn=None, alpha=20.0, beta=0.0):
     w = m * math.cos(a) * (math.pi * (zn - 0.5) + zp * inv(a)) + 2 * x * m * math.sin(a)
     return w, zn
 if __name__ == "__main__":
+    try: sys.stdout.reconfigure(encoding="utf-8")  # Windows: pipe (iLogic/MCP) không lỗi tiếng Việt
+    except Exception: pass
     a = [float(s.replace(",", ".")) for s in sys.argv[1:]]
     if len(a) < 2: print(__doc__); sys.exit(1)
     m, z = a[0], int(a[1]); x = a[2] if len(a) > 2 else 0.0

@@ -156,6 +156,8 @@ def _vn(t):
     return t.replace(".", ",")
 
 if __name__ == "__main__":
+    try: sys.stdout.reconfigure(encoding="utf-8")  # Windows: pipe (iLogic/MCP) không lỗi tiếng Việt
+    except Exception: pass
     args = [a for a in sys.argv[1:] if a != "--json"]; as_json = "--json" in sys.argv
     if len(args) != 2:
         print(__doc__); sys.exit(1)

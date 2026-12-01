@@ -30,6 +30,8 @@ def geom_tol(kind, D, grade):
     raise ValueError("Kích thước %g mm ngoài phạm vi bảng" % D)
 
 if __name__ == "__main__":
+    try: sys.stdout.reconfigure(encoding="utf-8")  # Windows: pipe (iLogic/MCP) không lỗi tiếng Việt
+    except Exception: pass
     as_json = "--json" in sys.argv; argv = [x for x in sys.argv if x != "--json"]
     if len(argv) != 4: print(__doc__); sys.exit(1)
     k, D, g = argv[1], float(argv[2].replace(",", ".")), int(argv[3])
