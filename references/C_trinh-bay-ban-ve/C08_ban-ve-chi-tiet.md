@@ -52,7 +52,7 @@ Vị trí **[KN – thông lệ TCVN/GOST]**: ghi bằng chữ **phía trên khu
 Thứ tự gợi ý **[KN]**:
 1. Yêu cầu về **vật liệu/phôi** (nếu cần ngoài ô vật liệu): ví dụ "*Phôi rèn*", "*Phôi đúc cấp chính xác…*".
 2. **Nhiệt luyện / cơ tính**: ví dụ "*Tôi cải thiện đạt 230…260 HB*"; "*Tôi cao tần bề mặt A, h 1…1,5; HRC 48…52*" (B03 mục 6).
-3. **Sai lệch kích thước không chỉ dẫn**: chọn **một** trong hai cách (A05): "*Sai lệch giới hạn của các kích thước không chỉ dẫn: H14, h14, ±IT14/2*" **hoặc** "*Dung sai chung theo ISO 2768-mK*".
+3. **Sai lệch kích thước không chỉ dẫn (A05 – bắt buộc duy nhất)**: "*Dung sai các kích thước còn lại cấp 12 theo TCVN 2263-1:2007-mk.*" (không dùng câu ISO 2768-mK).
 4. **Dung sai hình học bằng lời** (khi không ghi bằng ký hiệu), ví dụ "*Độ không đồng trục của các cổ trục Ø40k6 không quá 0,02*".
 5. **Bán kính góc lượn, mép vát không chỉ dẫn**: ví dụ "*Bán kính góc lượn không chỉ dẫn R1*"; "*Mép vát không chỉ dẫn 1×45°*".
 6. **Lớp phủ**: ví dụ "*Mạ kẽm…*", "*Sơn…*" (B03 mục 6).
